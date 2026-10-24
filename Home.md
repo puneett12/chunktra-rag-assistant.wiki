@@ -256,9 +256,7 @@ compromise.
 
 ## Project ownership
 
-**Puneet Tulsiani** — product owner and sole developer.
-MS Computer Science, Pace University (Seidenberg School).
-New York, NY.
+**Puneet Tulsiani** — product owner, software developer & building AI-Driven solutions.
 
 - GitHub: [[@puneett12](https://github.com/puneett12)]
 - LinkedIn: [[linkedin.com/in/puneettulsiani](https://linkedin.com/in/puneettulsiani)]
