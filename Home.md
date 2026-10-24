@@ -260,8 +260,8 @@ compromise.
 MS Computer Science, Pace University (Seidenberg School).
 New York, NY.
 
-- GitHub: [[@puneett12](https://github.com/puneett12)](https://github.com/puneett12)
-- LinkedIn: [[linkedin.com/in/puneettulsiani](https://linkedin.com/in/puneettulsiani)](https://linkedin.com/in/puneettulsiani)
+- GitHub: [[@puneett12](https://github.com/puneett12)]
+- LinkedIn: [[linkedin.com/in/puneettulsiani](https://linkedin.com/in/puneettulsiani)]
 
 As product owner, responsible for scope, prioritisation and the decisions
 recorded on this page — what gets built in which phase, which trade-offs are
